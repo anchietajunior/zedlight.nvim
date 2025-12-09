@@ -95,7 +95,12 @@ require("zedlight").setup({
 })
 ```
 
-### Configuration Examples
+### Screenshots
+
+<img width="1470" height="956" alt="Screenshot 2025-12-08 at 23 37 07" src="https://github.com/user-attachments/assets/dfb7e69f-7f64-4dcd-854a-d3d7f292c5cd" />
+
+<img width="1470" height="956" alt="Screenshot 2025-12-08 at 23 37 22" src="https://github.com/user-attachments/assets/e1d4828d-a983-4f15-81d0-73df15ce10da" />
+
 
 #### Transparent Background
 
