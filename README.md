@@ -24,7 +24,7 @@ A modern Neovim theme inspired by Zed's One Light color scheme, featuring compre
 
 ```lua
 {
-  "yourusername/zedlight.nvim",
+  "anchietajunior/zedlight.nvim",
   lazy = false,
   priority = 1000,
   opts = {
